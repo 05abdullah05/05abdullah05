@@ -1,4 +1,4 @@
-### Hi, I'm Abdullah 👋
+### Hi, I'm Abdullah
 
 I'm a programming student at Linköping University. I work with Flutter, Java and Spring Boot, C++, C#/.NET, Python and Ruby.
 
